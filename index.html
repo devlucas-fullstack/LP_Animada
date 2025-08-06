@@ -11,7 +11,69 @@
       href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&family=Syne:wght@700&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
     <title>Snitap Patins</title>
   </head>
-  <body></body>
+  <body>
+    <header>
+      <nav class="flex justify-between items-center">
+        <a href="#">
+          <img src="assets/logo.svg" alt="Logo" />
+        </a>
+        <a href="#">
+          <img src="assets/icons/shopping-bag-01.svg" alt="Cesta de compras" />
+        </a>
+      </nav>
+    </header>
+
+    <section
+      id="hero"
+      class="flex flex-col lg:flex-row items-center justify-between"
+    >
+      <main>
+        <div id="title">
+          <h1>
+            Snitap, sua vida<br />
+            mais
+            <div>
+              <span>radical</span>
+              <span>saudável</span>
+              <span>divertida</span>
+              <span>radical</span>
+            </div>
+          </h1>
+        </div>
+        <div id="btn" class="flex flex-col lg:flex-row gap-[2rem]">
+          <button
+            type="button"
+            id="btn-comprar"
+            class="flex flex-row items-center gap-[0.75rem] scale-up-center"
+          >
+            <img
+              src="assets/icons/shopping-bag-01.svg"
+              alt="Cesta de compras"
+            />
+            <span>Comprar agora</span>
+          </button>
+          <button
+            type="button"
+            class="flex flex-row items-center gap-[0.75rem] scale-up-center"
+          >
+            <img src="assets/icons/play.svg" alt="Botão de play" />
+            <span>veja em ação</span>
+          </button>
+        </div>
+      </main>
+      <aside>
+        <img
+          src="assets/hero/hero-image.png"
+          alt="Imagem de patins"
+          class="animate__animated animate__fadeInRightBig"
+        />
+      </aside>
+    </section>
+  </body>
 </html>

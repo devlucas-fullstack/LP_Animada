@@ -44,3 +44,160 @@ body {
   background-color: var(--background);
   color: var(--text);
 }
+
+/* header */
+header {
+  & nav {
+    max-width: 80rem;
+    margin-inline: auto;
+    padding: 0.75rem 2rem;
+
+    & a {
+      & img {
+        width: 2rem;
+        height: 2rem;
+        transition: transform 0.5s ease;
+      }
+
+      & [src*="logo"]:hover {
+        transform: rotate(90deg);
+      }
+
+      & [src*="shopping-bag"]:hover {
+        transform: rotate(30deg);
+      }
+    }
+  }
+}
+
+/* hero */
+#hero {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding: 2.5rem 2rem;
+
+  & main {
+    & #title {
+      & h1 {
+        font: bold 4rem/1.25 var(--ff-syne);
+
+        & div {
+          display: inline-block;
+          overflow: hidden;
+          height: 5rem;
+          width: min-content;
+          vertical-align: bottom;
+
+          & span:nth-child(1),
+          & span:nth-child(4) {
+            color: var(--snitap-sky-mid);
+          }
+
+          & span:nth-child(2) {
+            color: var(--snitap-joy-mad);
+          }
+
+          & span:nth-child(3) {
+            color: var(--snitap-leaf-mid);
+          }
+
+          & span {
+            display: block;
+            animation: slideUp 5s ease infinite;
+          }
+        }
+      }
+    }
+
+    & #btn {
+      margin-top: 3rem;
+
+      & button:first-child {
+        background-color: var(--snitap-sun);
+        border-radius: 5rem;
+        padding: 1.5rem 3rem;
+
+        & span {
+          font: 500 1rem/1.5 var(--ff-montserrat);
+          color: var(--text);
+          text-transform: uppercase;
+        }
+
+        &:hover {
+          -webkit-animation: scale-up-center 0.4s
+            cubic-bezier(0.39, 0.575, 0.565, 1) both;
+          animation: scale-up-center 0.4s cubic-bezier(0.39, 0.575, 0.565, 1)
+            both;
+        }
+      }
+
+      & button:last-child {
+        & img {
+          background-color: #ffffff;
+          border-radius: 50%;
+          padding: 1.5rem;
+          box-shadow: 0px 36px 15px rgba(0, 0, 0, 0.01),
+            0px 20px 12px rgba(0, 0, 0, 0.05), 0px 9px 9px rgba(0, 0, 0, 0.09),
+            0px 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        & span {
+          text-transform: uppercase;
+          font: 500 1rem/1.5 var(--ff-montserrat);
+          color: var(--text);
+        }
+
+        &:hover {
+          -webkit-animation: scale-up-center 0.4s
+            cubic-bezier(0.39, 0.575, 0.565, 1) both;
+          animation: scale-up-center 0.4s cubic-bezier(0.39, 0.575, 0.565, 1)
+            both;
+        }
+      }
+    }
+  }
+}
+
+/* keyframe do título */
+@keyframes slideUp {
+  0%,
+  22% {
+    transform: translateY(0);
+  }
+
+  33%,
+  55% {
+    transform: translateY(-5rem);
+  }
+
+  66%,
+  88% {
+    transform: translateY(-10rem);
+  }
+
+  100% {
+    transform: translateY(-15rem);
+  }
+}
+
+/* keyframe do botão */
+@-webkit-keyframes scale-up-center {
+  0% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+  100% {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+}
+@keyframes scale-up-center {
+  0% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+  100% {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+}
