@@ -15,6 +15,7 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
     />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
     <title>Snitap Patins</title>
   </head>
   <body>
@@ -98,5 +99,35 @@
         </div>
       </div>
     </section>
+
+    <section id="gallery">
+      <header>
+        <span>galeria de fotos</span>
+        <h2>#usesnitap por aí</h2>
+      </header>
+      <main class="flex flex-col gap-[2rem]">
+        <div
+          data-aos="fade-up"
+          data-aos-anchor-placement="bottom-bottom"
+          class="flex flex-col lg:flex-row gap-[2rem] mx-auto"
+        >
+          <div class="w-[30.5rem] h-[25rem] rounded-[2.5rem]"></div>
+          <div class="w-[43.5rem] h-[25rem] rounded-[2.5rem]"></div>
+        </div>
+        <div
+          data-aos="fade-up"
+          data-aos-anchor-placement="bottom-bottom"
+          class="flex flex-col lg:flex-row gap-[2rem] mx-auto"
+        >
+          <div class="w-[43.5rem] h-[25rem] rounded-[2.5rem]"></div>
+          <div class="w-[30.5rem] h-[25rem] rounded-[2.5rem]"></div>
+        </div>
+      </main>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
   </body>
 </html>
