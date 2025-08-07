@@ -439,3 +439,61 @@ footer {
     }
   }
 }
+
+/* media tablet */
+@media (min-width: 576px) and (max-width: 768px) {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  #hero {
+    & main {
+      & #btn {
+        & button:first-child {
+          width: 17.75rem;
+        }
+
+        & button:last-child {
+          width: 13rem;
+        }
+      }
+    }
+  }
+
+  #gallery {
+    & main {
+      & div:first-child,
+      & div:last-child {
+        & div {
+          width: 45rem;
+          height: 25rem;
+          gap: 1.5rem;
+          justify-content: center;
+          align-items: center;
+          background-size: contain;
+          background-position: center;
+        }
+      }
+    }
+  }
+
+  footer {
+    & #logo {
+      gap: 0.75rem;
+      align-items: center;
+      margin-bottom: 3rem;
+    }
+
+    & #menu {
+      margin-bottom: 3rem;
+
+      & ul {
+        gap: 1.5rem;
+      }
+    }
+  }
+}
